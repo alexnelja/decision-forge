@@ -22,3 +22,9 @@ packages/core/tsconfig.tsbuildinfo
 
 # Brainstorming visual companion scratch
 .superpowers/
+
+# Local SQLite databases
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
